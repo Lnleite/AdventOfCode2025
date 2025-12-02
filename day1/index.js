@@ -16,10 +16,9 @@ function safeCracker(safeData) {
           position = 0;
         }
       }
-    }
-
-    if (position === 0) {
-      password += 1;
+      if (position === 0) {
+        password += 1;
+      }
     }
   }
 
